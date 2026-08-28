@@ -12,3 +12,9 @@ PROYECTO DEL MODULO 5: SQL
    - Le damos un nombre al Diagrama y seleccionamos la base de datos Shakila
    - Ya tenemos el diagrama generado en el Panel Inferior
    - Haciendo clic derecho en el Diagrama, le hemos dado a guardar como archivo PNG
+4) Creación de un Script:
+   - Hacemos clic en el Editor SQL
+   - Seleccionamos nuevo script SQL
+   - Aparecerá una hoja en blanco en el panel central
+5) Resolución de Consultas
+   - Las consultas vienen detalladas en el propio archivo SQL

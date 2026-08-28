@@ -8,6 +8,7 @@ PROYECTO DEL MODULO 5: SQL
    - Hemos ejecutado el script que aparece al abrir el archivo
    - Ahora las tablas aparecen dentro de Shakila>Esquemas>Public>Tablas
 3) Generación del esquema de la base de datos:
-   - Dentro de Shakila>Esquemas>Public hemos hecho doble clic en Public
-   - Se ha abierto el esquema de la BBDD
-   - Lo hemos guardado como archivo PNG
+   - En el Panel inferior, en Diagrams, hacemos clic derecho y seleccionamos crear nuevo diagrama
+   - Le damos un nombre al Diagrama y seleccionamos la base de datos Shakila
+   - Ya tenemos el diagrama generado en el Panel Inferior
+   - Haciendo clic derecho en el Diagrama, le hemos dado a guardar como archivo PNG
